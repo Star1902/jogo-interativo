@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jogo de Clique Rápido</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="container">
+    <h1>Jogo de Clique Rápido</h1>
+    <div class="info" role="status" aria-live="polite">
+      <p>⏱️ Tempo restante: <span id="time">30</span> segundos</p>
+      <p>🎯 Pontos: <span id="score">0</span></p>
+    </div>
+    
+    <label for="difficulty">Dificuldade:</label>
+    <select id="difficulty">
+      <option value="easy">Fácil</option>
+      <option value="medium" selected>Médio</option>
+      <option value="hard">Difícil</option>
+    </select>
+
+    <button id="start-btn">Começar Jogo</button>
+  </header>
+
+  <main id="game-area"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>
